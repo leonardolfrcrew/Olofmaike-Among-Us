@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Versão_do_Mod-v3.3.1-00d2ff?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Among_Us-2026.9.29-ff2a54?style=for-the-badge&logo=steam&logoColor=white" />
+  <img src="https://img.shields.io/badge/Among_Us_Epic-v19.1e_7793-ff2a54?style=for-the-badge&logo=epicgames&logoColor=white" />
   <img src="https://img.shields.io/badge/Plataforma-Windows_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft_Security-Aprovado_%26_Liberado-00c853?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Modos-Online_%7C_LAN_%7C_Offline-ff9100?style=for-the-badge" />
@@ -70,7 +70,8 @@ O **Olofmaike Among Us (`OlofmaikesMenu v3.3.1`)** transforma completamente sua 
 
 | Modo / Ambiente | Status | Como funciona na prática |
 | :--- | :---: | :--- |
-| **Build do Jogo** | `2026.9.29` | Verificação automática na inicialização para evitar fechamentos inesperados. |
+| **Build atual da Epic Games** | `v19.1e` (build `7793`) | A DLL atualizada reconhece a versão interna `2026.12.1`. O carregamento até o menu principal foi verificado. |
+| **Build do pacote original** | `2026.9.29` | Versão indicada para o pacote original de `v3.3.1`. |
 | **Lojas de PC** | `Steam` & `Epic` | Suporte total para Windows 10 e Windows 11 (64-bit). |
 | **Online — Sala Privada** | 🟢 **100% Ativo** | Jogue com amigos com acesso completo aos comandos de **Host-Only** e **Force Role**. |
 | **Online — Sala Pública** | 🟢 **100% Ativo** | ESP, Radar, Revelar Votos, Movimentação e Spoofing de Privacidade operam perfeitamente. |
@@ -319,7 +320,7 @@ Força a reprodução das animações visuais para todos os jogadores verem (ou 
 
 | Problema / Sintoma | Causa | Como Resolver |
 | :--- | :--- | :--- |
-| **Aviso de versão incompatível no Menu Principal** | A versão do seu *Among Us* difere da build suportada (`2026.9.29`). | Atualize seu jogo na loja ou baixe a versão correspondente do mod. |
+| **Aviso de versão incompatível no Menu Principal** | A DLL instalada não reconhece a versão do jogo. | Na Epic Games, a DLL atualizada reconhece `v19.1e` (build `7793`, versão interna `2026.12.1`). |
 | **O jogo abre normal, mas apertar `Delete` não abre o menu** | Os arquivos foram colados dentro de uma subpasta em vez da raiz. | Mova todos os arquivos para a mesma pasta onde está o `Among Us.exe`. |
 | **Antivírus de terceiros acusou ameaça na DLL** | Falso positivo heurístico comum em mods de injeção. O `olofmaikesmenu.dll` já foi aprovado pela Microsoft ([ver comprovante](https://prnt.sc/lL23iNevpgIv)). | Adicione a pasta do *Among Us* às exceções do seu antivírus e extraia novamente. |
 | **Funções de "Host-Only" ou "Force Role" não funcionam** | Você entrou na sala de outra pessoa e não é o anfitrião (*Host*). | Crie sua própria sala privada/pública para ser o Host e liberar esses comandos. |
@@ -331,7 +332,7 @@ Força a reprodução das animações visuais para todos os jogadores verem (ou 
 
 * **Autoria & Personalização Visual:** **Olofmaike** — Responsável pela criação, personalização visual, interface e distribuição do pacote **Olofmaike Among Us (`OlofmaikesMenu`)**.
 * **Versão do Mod:** `v3.3.1` (`OlofmaikesMenu.dll`)
-* **Versão Suportada do Jogo:** Among Us `2026.9.29` (Windows 64-bit — Steam & Epic Games)
+* **Versão atual verificada na Epic Games:** Among Us `v19.1e`, build `7793` (`2026.12.1`) no Windows de 64 bits.
 * **Arquitetura & Tecnologias:**
   * **BepInEx Unity IL2CPP:** Framework de carregamento de plugins para Unity IL2CPP.
   * **0Harmony (HarmonyLib):** Biblioteca para aplicação de patches em tempo real.
